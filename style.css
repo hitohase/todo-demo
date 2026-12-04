@@ -1,0 +1,14 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #fff;
+  color: #222;
+  margin: 0;
+}
+main { max-width: 480px; margin: 40px auto; padding: 0 16px; }
+form { display: flex; gap: 8px; }
+form input { flex: 1; padding: 8px; }
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #eee; }
+li span { flex: 1; }
+.done { text-decoration: line-through; color: #999; }
+#count { color: #666; }
